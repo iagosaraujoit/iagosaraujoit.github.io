@@ -136,7 +136,7 @@ li {
 }
 
 .item a {
-  color: #e6ebe8
+  color: #e6ebe8;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
