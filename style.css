@@ -135,6 +135,16 @@ li {
   margin-bottom: 0;
 }
 
+.item a {
+  color: #e6ebe8
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.item a:hover {
+  opacity: 0.8;
+}
+
 /* Small screens: stack the columns */
 @media (max-width: 800px) {
   .container {
